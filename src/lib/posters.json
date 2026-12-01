@@ -1,0 +1,65 @@
+[
+	{
+		"id": "metropolis",
+		"title": "Metropolis",
+		"year": 1927,
+		"source": "https://commons.wikimedia.org/wiki/File:Boris_Bilinski_(1900-1948)_Plakat_f%C3%BCr_den_Film_Metropolis_(3).jpg",
+		"license": "Public domain"
+	},
+	{
+		"id": "the-general",
+		"title": "The General",
+		"year": 1926,
+		"source": "https://commons.wikimedia.org/wiki/File:The_General_(1926)_-_Movie_Poster_2.png",
+		"license": "Public domain"
+	},
+	{
+		"id": "charade",
+		"title": "Charade",
+		"year": 1963,
+		"source": "https://commons.wikimedia.org/wiki/File:Charade_(1963_poster).jpg",
+		"license": "Public domain"
+	},
+	{
+		"id": "caligari",
+		"title": "The Cabinet of Dr. Caligari",
+		"year": 1920,
+		"source": "https://commons.wikimedia.org/wiki/File:The_Cabinet_of_Doctor_Caligari_Movie_poster.jpg",
+		"license": "Public domain"
+	},
+	{
+		"id": "night-of-the-living-dead",
+		"title": "Night of the Living Dead",
+		"year": 1968,
+		"source": "https://commons.wikimedia.org/wiki/File:Night_Of_The_Living_Dead_(1968)_-_Poster.jpg",
+		"license": "Public domain"
+	},
+	{
+		"id": "his-girl-friday",
+		"title": "His Girl Friday",
+		"year": 1940,
+		"source": "https://commons.wikimedia.org/wiki/File:His_Girl_Friday_(1940_poster).jpg",
+		"license": "Public domain"
+	},
+	{
+		"id": "the-gold-rush",
+		"title": "The Gold Rush",
+		"year": 1925,
+		"source": "https://commons.wikimedia.org/wiki/File:Gold_rush_poster.jpg",
+		"license": "Public domain"
+	},
+	{
+		"id": "potemkin",
+		"title": "Battleship Potemkin",
+		"year": 1925,
+		"source": "https://commons.wikimedia.org/wiki/File:Vintage_Potemkin.jpg",
+		"license": "Public domain"
+	},
+	{
+		"id": "safety-last",
+		"title": "Safety Last!",
+		"year": 1923,
+		"source": "https://commons.wikimedia.org/wiki/File:Safety_last_poster.jpg",
+		"license": "Public domain"
+	}
+]

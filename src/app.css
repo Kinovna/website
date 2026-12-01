@@ -1,0 +1,138 @@
+/* Tokens shared with the Kinovna app (kinovna-sdk/brand/colors.json). */
+:root {
+	--bg: #07070b;
+	--surface: #0f0f17;
+	--card: #101017;
+	--tile: #181822;
+	--raised: #22222e;
+	--border: #2a2a38;
+	--text: #ececf3;
+	--text-2: #9a9aad;
+	--text-3: #5f5f73;
+	--amber: #f5b83d;
+	--amber-hover: #ffc95c;
+	--amber-ink: #1a1206;
+	--amber-bar: #c99838;
+	--amber-bg: #2b231b;
+	--atmos: #8fb8e8;
+	--atmos-bg: #142033;
+
+	--radius-xs: 4px;
+	--radius-sm: 6px;
+	--radius: 8px;
+	--radius-lg: 12px;
+	--radius-xl: 16px;
+
+	--font: 'Inter Variable', 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+	--mono: ui-monospace, 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace;
+
+	--max: 1240px;
+	--gutter: clamp(20px, 4vw, 40px);
+
+	color-scheme: dark;
+}
+
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+}
+
+html {
+	scroll-behavior: smooth;
+	scroll-padding-top: 80px;
+	-webkit-text-size-adjust: 100%;
+}
+
+body {
+	margin: 0;
+	background: var(--bg);
+	color: var(--text);
+	font-family: var(--font);
+	font-size: 16px;
+	line-height: 1.6;
+	font-feature-settings: 'cv11', 'ss01';
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+	text-rendering: optimizeLegibility;
+}
+
+h1,
+h2,
+h3,
+p {
+	margin: 0;
+	overflow-wrap: break-word;
+	hyphens: auto;
+}
+
+h1,
+h2,
+h3 {
+	text-wrap: balance;
+	letter-spacing: -0.02em;
+}
+
+p {
+	text-wrap: pretty;
+}
+
+a {
+	color: var(--amber);
+	text-decoration: none;
+}
+
+a:hover {
+	color: var(--amber-hover);
+}
+
+img {
+	display: block;
+	max-width: 100%;
+}
+
+code {
+	font-family: var(--mono);
+	font-size: 0.9em;
+}
+
+:focus-visible {
+	outline: 2px solid var(--amber);
+	outline-offset: 3px;
+	border-radius: var(--radius-xs);
+}
+
+::selection {
+	background: rgb(245 184 61 / 0.35);
+}
+
+.wrap {
+	width: 100%;
+	max-width: var(--max);
+	margin-inline: auto;
+	padding-inline: var(--gutter);
+}
+
+.sr-only {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	padding: 0;
+	margin: -1px;
+	overflow: hidden;
+	clip: rect(0 0 0 0);
+	white-space: nowrap;
+	border: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	html {
+		scroll-behavior: auto;
+	}
+	*,
+	*::before,
+	*::after {
+		animation-duration: 0.01ms !important;
+		transition-duration: 0.01ms !important;
+	}
+}
