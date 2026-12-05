@@ -10,18 +10,20 @@
 	const i18n = useI18n();
 	let n = $derived(i18n.t.nav);
 	let open = $state(false);
+	// anchors point to the home page so they also work from subpages (privacy policy)
+	let home = $derived(resolve('/[lang]', { lang: i18n.locale }));
 
 	let links = $derived([
-		{ href: '#features', label: n.features },
-		{ href: '#apps', label: n.apps },
-		{ href: '#download', label: n.download },
-		{ href: '#server', label: n.server }
+		{ href: `${home}#features`, label: n.features },
+		{ href: `${home}#apps`, label: n.apps },
+		{ href: `${home}#download`, label: n.download },
+		{ href: `${home}#server`, label: n.server }
 	]);
 </script>
 
 <header>
 	<div class="wrap bar">
-		<a class="home" href={resolve('/[lang]', { lang: i18n.locale })} aria-label="Kinovna"><Logo size={30} /></a>
+		<a class="home" href={home} aria-label="Kinovna"><Logo size={30} /></a>
 
 		<nav class:open aria-label={n.menu}>
 			{#each links as link (link.href)}
@@ -34,7 +36,7 @@
 				<GitHubIcon />
 			</a>
 			<LanguageMenu />
-			<span class="cta"><Button href="#download" size="sm">{n.download}</Button></span>
+			<span class="cta"><Button href="{home}#download" size="sm">{n.download}</Button></span>
 			<button
 				class="toggle"
 				type="button"

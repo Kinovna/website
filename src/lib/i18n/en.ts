@@ -185,8 +185,26 @@ const en = {
 		plugins: 'Plugin catalog',
 		sdk: 'Plugin SDK',
 		github: 'GitHub',
+		privacy: "Privacy policy",
 		languages: 'Languages',
 		posters: 'Film posters in the screenshots are in the public domain, from Wikimedia Commons.'
+	},
+	privacy: {
+		title: "Privacy policy",
+		updated: "Last updated",
+		intro: "This policy covers the Kinovna apps (Android, Android TV / Google TV, desktop, smart TV, iPhone, iPad and Apple TV) and the kinovna.com website.",
+		sections: [
+			{ title: "In short", body: ["Kinovna apps are clients for a Kinovna server that you, or someone you trust, run yourself. The apps send your data only to the server you connect them to. The Kinovna project does not operate any service that receives your data.", "The apps contain no advertising, analytics, tracking or crash reporting, and they do not sell or share your data."] },
+			{ title: "Data the apps handle", body: ["Server address, your user name and password (sent only to your server when you sign in; the app then keeps an access token stored encrypted on the device).", "Profiles, settings, playback positions and watch history: they are saved on your server so you can continue on another device.", "Downloaded videos for offline viewing stay in the app storage on your device."] },
+			{ title: "Who can see it", body: ["Your data is stored on the Kinovna server you connect to and is accessible to whoever administers that server. The Kinovna developers have no access to it. Depending on its configuration, a server may fetch movie information and images from online databases; that is done by the server, not by the apps."] },
+			{ title: "Third-party services", body: ["Chromecast: when you cast, the Cast device and Google receive the stream address and the title being played. Google’s privacy policy applies.", "Android TV / Google TV: titles you are watching are added to the system “Continue watching” row on your TV.", "The desktop app checks GitHub for new versions. App stores (Google Play, Microsoft Store and others) process data under their own policies."] },
+			{ title: "Permissions", body: ["Internet and network state (connecting to your server), notifications and foreground services (background playback and downloads), and on TV the system channel provider (the “Continue watching” row). No location, contacts, camera or microphone."] },
+			{ title: "Security", body: ["Use HTTPS for servers reachable from the internet. Plain HTTP is allowed so the apps can connect to servers on a home network."] },
+			{ title: "Deleting your data", body: ["Uninstalling the app deletes everything it stored on the device. Your account, history and settings on the server can be deleted by the server administrator."] },
+			{ title: "Children", body: ["Kinovna is not directed at children under 13 and does not knowingly collect their data."] },
+			{ title: "The kinovna.com website", body: ["The website uses no cookies and no analytics. Your browser remembers only the language you chose (local storage). The hosting and CDN provider processes technical data such as IP addresses to deliver the site and protect it from attacks."] },
+			{ title: "Changes and contact", body: ["We will publish any changes on this page together with the date of the update. Questions about privacy: github.com/Kinovna."] }
+		]
 	}
 };
 

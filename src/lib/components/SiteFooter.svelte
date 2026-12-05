@@ -7,8 +7,11 @@
 	const i18n = useI18n();
 	let f = $derived(i18n.t.footer);
 
+	let home = $derived(resolve('/[lang]', { lang: i18n.locale }));
+
 	let links = $derived([
-		{ href: '#download', label: i18n.t.nav.download, external: false },
+		{ href: `${home}#download`, label: i18n.t.nav.download, external: false },
+		{ href: resolve('/[lang]/privacy', { lang: i18n.locale }), label: f.privacy, external: false },
 		{ href: RELEASES_URL, label: f.releases, external: true },
 		{ href: 'https://github.com/Kinovna/kinovna-plugins', label: f.plugins, external: true },
 		{ href: 'https://github.com/Kinovna/kinovna-sdk', label: f.sdk, external: true },

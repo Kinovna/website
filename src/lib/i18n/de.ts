@@ -187,8 +187,26 @@ const de: Dictionary = {
 		plugins: 'Plugin-Katalog',
 		sdk: 'Plugin-SDK',
 		github: 'GitHub',
+		privacy: "Datenschutz",
 		languages: 'Sprachen',
 		posters: 'Die Filmplakate in den Screenshots sind gemeinfrei und stammen aus Wikimedia Commons.'
+	},
+	privacy: {
+		title: "Datenschutzerklärung",
+		updated: "Zuletzt aktualisiert",
+		intro: "Diese Erklärung gilt für die Kinovna-Apps (Android, Android TV / Google TV, Desktop, Smart-TVs, iPhone, iPad und Apple TV) und die Website kinovna.com.",
+		sections: [
+			{ title: "Kurz gesagt", body: ["Die Kinovna-Apps sind Clients für einen Kinovna-Server, den Sie selbst oder jemand, dem Sie vertrauen, betreiben. Die Apps senden Ihre Daten nur an den Server, mit dem Sie sie verbinden. Das Kinovna-Projekt betreibt keinen Dienst, der Ihre Daten erhält.", "Die Apps enthalten keine Werbung, keine Analyse, kein Tracking und keine Absturzberichte und verkaufen oder teilen Ihre Daten nicht."] },
+			{ title: "Welche Daten die Apps verarbeiten", body: ["Serveradresse, Benutzername und Passwort (werden nur bei der Anmeldung an Ihren Server gesendet; danach speichert die App ein Zugriffstoken verschlüsselt auf dem Gerät).", "Profile, Einstellungen, Wiedergabepositionen und Wiedergabeverlauf: Sie werden auf Ihrem Server gespeichert, damit Sie auf einem anderen Gerät weitermachen können.", "Zum Offline-Ansehen heruntergeladene Videos bleiben im App-Speicher auf Ihrem Gerät."] },
+			{ title: "Wer Zugriff hat", body: ["Ihre Daten liegen auf dem Kinovna-Server, mit dem Sie sich verbinden, und sind für dessen Administrator zugänglich. Die Kinovna-Entwickler haben keinen Zugriff. Je nach Konfiguration kann der Server Filminformationen und Bilder aus Online-Datenbanken abrufen; das tut der Server, nicht die Apps."] },
+			{ title: "Dienste Dritter", body: ["Chromecast: Beim Streamen erhalten das Cast-Gerät und Google die Stream-Adresse und den Titel. Es gilt die Datenschutzerklärung von Google.", "Android TV / Google TV: Angefangene Titel werden der System-Zeile „Weiterschauen“ auf Ihrem Fernseher hinzugefügt.", "Die Desktop-App sucht auf GitHub nach neuen Versionen. App-Stores (Google Play, Microsoft Store und andere) verarbeiten Daten nach ihren eigenen Richtlinien."] },
+			{ title: "Berechtigungen", body: ["Internet und Netzwerkstatus (Verbindung zu Ihrem Server), Benachrichtigungen und Vordergrunddienste (Wiedergabe im Hintergrund und Downloads), auf dem Fernseher der System-Kanalanbieter (Zeile „Weiterschauen“). Kein Standort, keine Kontakte, keine Kamera, kein Mikrofon."] },
+			{ title: "Sicherheit", body: ["Verwenden Sie HTTPS für Server, die aus dem Internet erreichbar sind. Unverschlüsseltes HTTP ist erlaubt, damit sich die Apps mit Servern im Heimnetz verbinden können."] },
+			{ title: "Löschen Ihrer Daten", body: ["Beim Deinstallieren der App wird alles gelöscht, was sie auf dem Gerät gespeichert hat. Ihr Konto, Ihren Verlauf und Ihre Einstellungen auf dem Server kann der Serveradministrator löschen."] },
+			{ title: "Kinder", body: ["Kinovna richtet sich nicht an Kinder unter 13 Jahren und erhebt wissentlich keine Daten von ihnen."] },
+			{ title: "Die Website kinovna.com", body: ["Die Website verwendet keine Cookies und keine Analyse. Ihr Browser merkt sich nur die gewählte Sprache (lokaler Speicher). Der Hosting- und CDN-Anbieter verarbeitet technische Daten wie IP-Adressen, um die Website auszuliefern und vor Angriffen zu schützen."] },
+			{ title: "Änderungen und Kontakt", body: ["Änderungen veröffentlichen wir auf dieser Seite mit dem Datum der Aktualisierung. Fragen zum Datenschutz: github.com/Kinovna."] }
+		]
 	}
 };
 

@@ -187,8 +187,26 @@ const hu: Dictionary = {
 		plugins: 'Bővítménykatalógus',
 		sdk: 'Bővítmény-SDK',
 		github: 'GitHub',
+		privacy: "Adatvédelem",
 		languages: 'Nyelvek',
 		posters: 'A képernyőképeken látható filmplakátok közkincsek, a Wikimedia Commonsból származnak.'
+	},
+	privacy: {
+		title: "Adatvédelmi irányelvek",
+		updated: "Utolsó frissítés",
+		intro: "Ezek az irányelvek a Kinovna alkalmazásokra (Android, Android TV / Google TV, asztali gép, okostévék, iPhone, iPad és Apple TV) és a kinovna.com webhelyre vonatkoznak.",
+		sections: [
+			{ title: "Röviden", body: ["A Kinovna alkalmazások egy Kinovna szerver kliensei, amelyet Ön vagy valaki, akiben megbízik, saját maga üzemeltet. Az alkalmazások az adatait csak arra a szerverre küldik, amelyhez csatlakoztatja őket. A Kinovna projekt nem üzemeltet olyan szolgáltatást, amely megkapná az adatait.", "Az alkalmazások nem tartalmaznak hirdetést, analitikát, követést vagy összeomlás-jelentést, és nem adják el és nem osztják meg az adatait."] },
+			{ title: "Milyen adatokat kezelnek az alkalmazások", body: ["A szerver címét, a felhasználónevet és a jelszót (csak bejelentkezéskor kerül az Ön szerverére; utána az alkalmazás egy hozzáférési tokent tárol titkosítva az eszközön).", "Profilok, beállítások, lejátszási pozíciók és megtekintési előzmények: az Ön szerverén tárolódnak, hogy egy másik eszközön folytathassa.", "Az offline megtekintéshez letöltött videók az alkalmazás tárhelyén maradnak az eszközén."] },
+			{ title: "Ki fér hozzá", body: ["Az adatai azon a Kinovna szerveren vannak, amelyhez csatlakozik, és annak rendszergazdája fér hozzájuk. A Kinovna fejlesztői nem férnek hozzájuk. Beállítástól függően a szerver filminformációkat és képeket tölthet le online adatbázisokból; ezt a szerver végzi, nem az alkalmazások."] },
+			{ title: "Harmadik féltől származó szolgáltatások", body: ["Chromecast: átküldéskor a Cast eszköz és a Google megkapja a stream címét és a lejátszott cím nevét. A Google adatvédelmi irányelvei érvényesek.", "Android TV / Google TV: az elkezdett címek bekerülnek a tévé „Megtekintés folytatása” rendszersorába.", "Az asztali alkalmazás a GitHubon keres új verziókat. Az alkalmazásboltok (Google Play, Microsoft Store és mások) saját irányelveik szerint kezelik az adatokat."] },
+			{ title: "Engedélyek", body: ["Internet és hálózati állapot (kapcsolódás a szerverhez), értesítések és előtérben futó szolgáltatások (háttérlejátszás és letöltések), tévén a rendszer csatornaszolgáltatója (a „Megtekintés folytatása” sor). Nincs helymeghatározás, névjegyek, kamera vagy mikrofon."] },
+			{ title: "Biztonság", body: ["Az internetről elérhető szervereknél használjon HTTPS-t. A titkosítatlan HTTP engedélyezett, hogy az alkalmazások otthoni hálózaton lévő szerverekhez is csatlakozhassanak."] },
+			{ title: "Az adatok törlése", body: ["Az alkalmazás eltávolításakor minden törlődik, amit az eszközön tárolt. A szerveren lévő fiókját, előzményeit és beállításait a szerver rendszergazdája törölheti."] },
+			{ title: "Gyermekek", body: ["A Kinovna nem 13 év alatti gyermekeknek készült, és tudatosan nem gyűjt róluk adatot."] },
+			{ title: "A kinovna.com webhely", body: ["A webhely nem használ sütiket és analitikát. A böngésző csak a választott nyelvet jegyzi meg (helyi tárhely). A tárhely- és CDN-szolgáltató technikai adatokat, például IP-címeket kezel a webhely kiszolgálásához és a támadások elleni védelemhez."] },
+			{ title: "Változások és kapcsolat", body: ["Az esetleges változásokat ezen az oldalon tesszük közzé a frissítés dátumával. Adatvédelmi kérdések: github.com/Kinovna."] }
+		]
 	}
 };
 

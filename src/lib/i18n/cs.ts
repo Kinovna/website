@@ -187,8 +187,26 @@ const cs: Dictionary = {
 		plugins: 'Katalog pluginů',
 		sdk: 'SDK pro pluginy',
 		github: 'GitHub',
+		privacy: "Zásady ochrany soukromí",
 		languages: 'Jazyky',
 		posters: 'Filmové plakáty na snímcích jsou volné dílo z Wikimedia Commons.'
+	},
+	privacy: {
+		title: "Zásady ochrany soukromí",
+		updated: "Poslední aktualizace",
+		intro: "Tyto zásady platí pro aplikace Kinovna (Android, Android TV / Google TV, desktop, chytré televize, iPhone, iPad a Apple TV) a web kinovna.com.",
+		sections: [
+			{ title: "Stručně", body: ["Aplikace Kinovna jsou klienti serveru Kinovna, který provozujete vy nebo někdo, komu důvěřujete. Aplikace posílají vaše data jen na server, ke kterému je připojíte. Projekt Kinovna neprovozuje žádnou službu, která by vaše data získávala.", "Aplikace neobsahují reklamy, analytiku, sledování ani hlášení pádů a vaše data neprodávají ani s nikým nesdílejí."] },
+			{ title: "Jaká data aplikace zpracovávají", body: ["Adresu serveru, uživatelské jméno a heslo (posílá se jen na váš server při přihlášení; aplikace si pak uloží přístupový token šifrovaně v zařízení).", "Profily, nastavení, pozice přehrávání a historii sledování: ukládají se na váš server, abyste mohli pokračovat na jiném zařízení.", "Videa stažená pro offline sledování zůstávají v úložišti aplikace ve vašem zařízení."] },
+			{ title: "Kdo k nim má přístup", body: ["Vaše data jsou uložená na serveru Kinovna, ke kterému se připojujete, a má k nim přístup jeho správce. Vývojáři Kinovny k nim přístup nemají. Podle nastavení může server stahovat informace o filmech a obrázky z online databází; dělá to server, ne aplikace."] },
+			{ title: "Služby třetích stran", body: ["Chromecast: při odesílání do zařízení dostane zařízení Cast a Google adresu streamu a název přehrávaného titulu. Platí zásady ochrany soukromí Googlu.", "Android TV / Google TV: rozkoukané tituly se přidávají do systémového řádku „Pokračovat ve sledování“ ve vaší televizi.", "Desktopová aplikace kontroluje nové verze na GitHubu. Obchody s aplikacemi (Google Play, Microsoft Store a další) zpracovávají data podle vlastních zásad."] },
+			{ title: "Oprávnění", body: ["Internet a stav sítě (připojení k vašemu serveru), oznámení a služby na popředí (přehrávání na pozadí a stahování), na televizi systémový poskytovatel kanálů (řádek „Pokračovat ve sledování“). Žádná poloha, kontakty, fotoaparát ani mikrofon."] },
+			{ title: "Zabezpečení", body: ["U serverů dostupných z internetu používejte HTTPS. Nešifrované HTTP je povolené, aby se aplikace mohly připojit k serverům v domácí síti."] },
+			{ title: "Smazání dat", body: ["Odinstalováním aplikace se smaže vše, co uložila v zařízení. Váš účet, historii a nastavení na serveru může smazat správce serveru."] },
+			{ title: "Děti", body: ["Kinovna není určena dětem mladším 13 let a vědomě o nich data neshromažďuje."] },
+			{ title: "Web kinovna.com", body: ["Web nepoužívá cookies ani analytiku. Prohlížeč si pamatuje jen zvolený jazyk (místní úložiště). Poskytovatel hostingu a CDN zpracovává technické údaje, například IP adresy, aby mohl web doručit a chránit před útoky."] },
+			{ title: "Změny a kontakt", body: ["Případné změny zveřejníme na této stránce spolu s datem aktualizace. Dotazy k ochraně soukromí: github.com/Kinovna."] }
+		]
 	}
 };
 
