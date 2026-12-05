@@ -22,6 +22,7 @@ const en = {
 		version: 'Version {version}',
 		released: 'released {date}',
 		notes: 'What’s new',
+		openSource: 'Open source',
 		shotLabel: 'The movie library in Kinovna'
 	},
 	shot: {
@@ -165,10 +166,10 @@ const en = {
 	},
 	server: {
 		title: 'The server',
-		lead: 'The apps connect to a Kinovna server running in your home. It serves the library, the API and the web app from one process.',
+		lead: 'The apps connect to a Kinovna server running in your home. It serves the library, the API and the web app from one process — free and open source under the AGPL-3.0.',
 		os: 'Linux with systemd',
-		osNote: 'Rocky Linux 9 and RHEL 9 have install scripts',
-		db: 'MariaDB 10.5 or newer',
+		osNote: 'install scripts for Rocky Linux 9 and RHEL 9',
+		db: 'MariaDB 10.11 or newer',
 		dbNote: 'migrations run on every start',
 		media: 'ffmpeg 7 and MediaInfo',
 		mediaNote: 'for analysing files and converting audio',
@@ -176,11 +177,26 @@ const en = {
 		portNote: 'web app and API, works behind a reverse proxy',
 		storage: 'Local disks and NFS',
 		storageNote: 'any number of storage roots, read-only or writable',
-		availability: 'Server packages are not public yet. If you were given access to a Kinovna server, the apps above are all you need.'
+		install: 'Install on Rocky Linux 9',
+		installLead: 'The server is built from source on the machine it runs on. Four commands, run as a user with sudo:',
+		steps: {
+			source: 'Get the source',
+			deps: 'Install MariaDB, ffmpeg, MediaInfo, Node.js and pnpm',
+			depsNote: 'Rust comes from rustup.rs.',
+			build: 'Build the web app and the server',
+			service: 'Create the database, the configuration and the systemd service',
+			serviceNote: 'Then open port 8096 in a browser; a setup wizard takes it from there.'
+		},
+		guide: 'Installation guide',
+		code: 'Source code',
+		other: 'Other distributions and updates are covered in the installation guide.',
+		license: 'Server and apps: AGPL-3.0 · SDK and plugins: MIT'
 	},
 	footer: {
 		tagline: 'Your own media server for movies and series.',
 		project: 'Project',
+		serverCode: 'Server source code',
+		appsCode: 'App source code',
 		releases: 'Releases',
 		plugins: 'Plugin catalog',
 		sdk: 'Plugin SDK',

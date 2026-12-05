@@ -1,6 +1,7 @@
 <script lang="ts">
 	import { resolve } from '$app/paths';
 	import { useI18n } from '#lib/i18n/index.ts';
+	import { GITHUB } from '#lib/links.ts';
 	import { Menu, X } from '@lucide/svelte';
 	import Button from './Button.svelte';
 	import GitHubIcon from './GitHubIcon.svelte';
@@ -32,7 +33,7 @@
 		</nav>
 
 		<div class="tools">
-			<a class="github" href="https://github.com/Kinovna" target="_blank" rel="noopener" aria-label={n.github} title={n.github}>
+			<a class="github" href={GITHUB} target="_blank" rel="noopener" aria-label={n.github} title={n.github}>
 				<GitHubIcon />
 			</a>
 			<LanguageMenu />

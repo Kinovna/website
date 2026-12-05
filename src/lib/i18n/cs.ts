@@ -24,6 +24,7 @@ const cs: Dictionary = {
 		version: 'Verze {version}',
 		released: 'vydáno {date}',
 		notes: 'Co je nového',
+		openSource: 'Open source',
 		shotLabel: 'Knihovna filmů v Kinovně'
 	},
 	shot: {
@@ -167,22 +168,37 @@ const cs: Dictionary = {
 	},
 	server: {
 		title: 'Server',
-		lead: 'Aplikace se připojují k serveru Kinovna, který běží u tebe doma. Knihovnu, API i webovou aplikaci obsluhuje jeden proces.',
+		lead: 'Aplikace se připojují k serveru Kinovny, který běží u tebe doma. Knihovnu, API i webovou aplikaci obsluhuje jeden proces — zdarma a s otevřeným kódem pod licencí AGPL-3.0.',
 		os: 'Linux se systemd',
-		osNote: 'pro Rocky Linux 9 a RHEL 9 jsou instalační skripty',
-		db: 'MariaDB 10.5 nebo novější',
+		osNote: 'instalační skripty pro Rocky Linux 9 a RHEL 9',
+		db: 'MariaDB 10.11 nebo novější',
 		dbNote: 'migrace proběhnou při každém startu',
 		media: 'ffmpeg 7 a MediaInfo',
-		mediaNote: 'pro analýzu souborů a převod zvuku',
+		mediaNote: 'pro rozbor souborů a převod zvuku',
 		port: 'Port 8096',
-		portNote: 'webová aplikace a API, funguje za reverzní proxy',
-		storage: 'Lokální disky a NFS',
-		storageNote: 'libovolný počet kořenů úložiště, jen pro čtení nebo zapisovatelných',
-		availability: 'Balíčky serveru zatím nejsou veřejné. Pokud máš přístup k serveru Kinovna, stačí ti aplikace výše.'
+		portNote: 'webová aplikace a API, funguje i za reverzní proxy',
+		storage: 'Místní disky a NFS',
+		storageNote: 'libovolný počet úložišť, jen pro čtení nebo zapisovatelná',
+		install: 'Instalace na Rocky Linux 9',
+		installLead: 'Server se sestaví ze zdrojového kódu přímo na stroji, kde poběží. Čtyři příkazy pod uživatelem se sudo:',
+		steps: {
+			source: 'Stáhni zdrojový kód',
+			deps: 'Nainstaluj MariaDB, ffmpeg, MediaInfo, Node.js a pnpm',
+			depsNote: 'Rust nainstaluješ přes rustup.rs.',
+			build: 'Sestav webovou aplikaci a server',
+			service: 'Vytvoř databázi, konfiguraci a službu systemd',
+			serviceNote: 'Pak otevři v prohlížeči port 8096, dál tě provede průvodce nastavením.'
+		},
+		guide: 'Instalační návod',
+		code: 'Zdrojový kód',
+		other: 'Jiné distribuce a aktualizace popisuje instalační návod.',
+		license: 'Server a aplikace: AGPL-3.0 · SDK a pluginy: MIT'
 	},
 	footer: {
 		tagline: 'Vlastní media server pro filmy a seriály.',
 		project: 'Projekt',
+		serverCode: 'Zdrojový kód serveru',
+		appsCode: 'Zdrojový kód aplikací',
 		releases: 'Vydání',
 		plugins: 'Katalog pluginů',
 		sdk: 'SDK pro pluginy',

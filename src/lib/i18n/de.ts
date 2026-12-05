@@ -24,6 +24,7 @@ const de: Dictionary = {
 		version: 'Version {version}',
 		released: 'veröffentlicht am {date}',
 		notes: 'Neuerungen',
+		openSource: 'Open Source',
 		shotLabel: 'Die Filmbibliothek in Kinovna'
 	},
 	shot: {
@@ -167,22 +168,37 @@ const de: Dictionary = {
 	},
 	server: {
 		title: 'Der Server',
-		lead: 'Die Apps verbinden sich mit einem Kinovna-Server, der bei dir zu Hause läuft. Bibliothek, API und Web-App laufen in einem einzigen Prozess.',
+		lead: 'Die Apps verbinden sich mit einem Kinovna-Server bei dir zu Hause. Ein einziger Prozess liefert Mediathek, API und Web-App — kostenlos und quelloffen unter der AGPL-3.0.',
 		os: 'Linux mit systemd',
-		osNote: 'für Rocky Linux 9 und RHEL 9 gibt es Installationsskripte',
-		db: 'MariaDB 10.5 oder neuer',
+		osNote: 'Installationsskripte für Rocky Linux 9 und RHEL 9',
+		db: 'MariaDB 10.11 oder neuer',
 		dbNote: 'Migrationen laufen bei jedem Start',
 		media: 'ffmpeg 7 und MediaInfo',
 		mediaNote: 'zum Analysieren der Dateien und Umwandeln des Tons',
 		port: 'Port 8096',
-		portNote: 'Web-App und API, funktioniert hinter einem Reverse Proxy',
+		portNote: 'Web-App und API, funktioniert auch hinter einem Reverse Proxy',
 		storage: 'Lokale Festplatten und NFS',
 		storageNote: 'beliebig viele Speicherorte, schreibgeschützt oder beschreibbar',
-		availability: 'Serverpakete sind noch nicht öffentlich. Wenn du Zugang zu einem Kinovna-Server hast, brauchst du nur die Apps oben.'
+		install: 'Installation unter Rocky Linux 9',
+		installLead: 'Der Server wird auf dem Rechner, auf dem er läuft, aus dem Quellcode gebaut. Vier Befehle als Benutzer mit sudo:',
+		steps: {
+			source: 'Quellcode holen',
+			deps: 'MariaDB, ffmpeg, MediaInfo, Node.js und pnpm installieren',
+			depsNote: 'Rust installierst du über rustup.rs.',
+			build: 'Web-App und Server bauen',
+			service: 'Datenbank, Konfiguration und systemd-Dienst anlegen',
+			serviceNote: 'Danach Port 8096 im Browser öffnen, der Einrichtungsassistent übernimmt den Rest.'
+		},
+		guide: 'Installationsanleitung',
+		code: 'Quellcode',
+		other: 'Andere Distributionen und Updates beschreibt die Installationsanleitung.',
+		license: 'Server und Apps: AGPL-3.0 · SDK und Plugins: MIT'
 	},
 	footer: {
 		tagline: 'Dein eigener Medienserver für Filme und Serien.',
 		project: 'Projekt',
+		serverCode: 'Quellcode des Servers',
+		appsCode: 'Quellcode der Apps',
 		releases: 'Versionen',
 		plugins: 'Plugin-Katalog',
 		sdk: 'Plugin-SDK',

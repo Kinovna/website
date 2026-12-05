@@ -24,6 +24,7 @@ const hu: Dictionary = {
 		version: '{version} verzió',
 		released: 'megjelent: {date}',
 		notes: 'Újdonságok',
+		openSource: 'Nyílt forráskód',
 		shotLabel: 'A filmkönyvtár a Kinovnában'
 	},
 	shot: {
@@ -167,10 +168,10 @@ const hu: Dictionary = {
 	},
 	server: {
 		title: 'A szerver',
-		lead: 'Az alkalmazások az otthonodban futó Kinovna-szerverhez csatlakoznak. A könyvtárat, az API-t és a webes alkalmazást egyetlen folyamat szolgálja ki.',
+		lead: 'Az alkalmazások az otthonodban futó Kinovna-szerverhez csatlakoznak. A könyvtárat, az API-t és a webes alkalmazást egyetlen folyamat szolgálja ki — ingyenesen, nyílt forráskóddal, AGPL-3.0 licenc alatt.',
 		os: 'Linux systemd-vel',
-		osNote: 'Rocky Linux 9-hez és RHEL 9-hez telepítőszkriptek vannak',
-		db: 'MariaDB 10.5 vagy újabb',
+		osNote: 'telepítőszkriptek Rocky Linux 9-hez és RHEL 9-hez',
+		db: 'MariaDB 10.11 vagy újabb',
 		dbNote: 'a migrációk minden indításkor lefutnak',
 		media: 'ffmpeg 7 és MediaInfo',
 		mediaNote: 'a fájlok elemzéséhez és a hang átalakításához',
@@ -178,11 +179,26 @@ const hu: Dictionary = {
 		portNote: 'webes alkalmazás és API, reverse proxy mögött is működik',
 		storage: 'Helyi lemezek és NFS',
 		storageNote: 'tetszőleges számú tároló, csak olvasható vagy írható',
-		availability: 'A szervercsomagok még nem nyilvánosak. Ha van hozzáférésed egy Kinovna-szerverhez, csak a fenti alkalmazásokra van szükséged.'
+		install: 'Telepítés Rocky Linux 9-re',
+		installLead: 'A szervert forráskódból kell lefordítani azon a gépen, ahol futni fog. Négy parancs egy sudo-jogú felhasználóval:',
+		steps: {
+			source: 'Töltsd le a forráskódot',
+			deps: 'Telepítsd a MariaDB-t, az ffmpeget, a MediaInfót, a Node.js-t és a pnpm-et',
+			depsNote: 'A Rustot a rustup.rs oldalról telepítheted.',
+			build: 'Fordítsd le a webes alkalmazást és a szervert',
+			service: 'Hozd létre az adatbázist, a konfigurációt és a systemd-szolgáltatást',
+			serviceNote: 'Ezután nyisd meg böngészőben a 8096-os portot, a beállítási varázsló végigvezet.'
+		},
+		guide: 'Telepítési útmutató',
+		code: 'Forráskód',
+		other: 'Más disztribúciókat és a frissítést a telepítési útmutató írja le.',
+		license: 'Szerver és alkalmazások: AGPL-3.0 · SDK és bővítmények: MIT'
 	},
 	footer: {
 		tagline: 'Saját médiaszerver filmekhez és sorozatokhoz.',
 		project: 'Projekt',
+		serverCode: 'A szerver forráskódja',
+		appsCode: 'Az alkalmazások forráskódja',
 		releases: 'Kiadások',
 		plugins: 'Bővítménykatalógus',
 		sdk: 'Bővítmény-SDK',

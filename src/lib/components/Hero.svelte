@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { fmt, formatDate, useI18n } from '#lib/i18n/index.ts';
+	import { SERVER_REPO } from '#lib/links.ts';
 	import { version, type Release } from '#lib/release.ts';
 	import { ArrowDown } from '@lucide/svelte';
 	import AppFrame from './AppFrame.svelte';
@@ -27,6 +28,8 @@
 			<span>{fmt(h.released, { date: formatDate(release.published, i18n.locale) })}</span>
 			<span aria-hidden="true">·</span>
 			<a href={release.url} target="_blank" rel="noopener">{h.notes}</a>
+			<span aria-hidden="true">·</span>
+			<a href={SERVER_REPO} target="_blank" rel="noopener">{h.openSource}</a>
 		</p>
 	</div>
 

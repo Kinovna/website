@@ -1,6 +1,7 @@
 <script lang="ts">
 	import { resolve } from '$app/paths';
 	import { LOCALE_NAMES, LOCALES, useI18n } from '#lib/i18n/index.ts';
+	import { CLIENTS_REPO, GITHUB, PLUGINS_REPO, SDK_REPO, SERVER_REPO } from '#lib/links.ts';
 	import { RELEASES_URL } from '#lib/release.ts';
 	import Logo from './Logo.svelte';
 
@@ -11,11 +12,13 @@
 
 	let links = $derived([
 		{ href: `${home}#download`, label: i18n.t.nav.download, external: false },
-		{ href: resolve('/[lang]/privacy', { lang: i18n.locale }), label: f.privacy, external: false },
+		{ href: SERVER_REPO, label: f.serverCode, external: true },
+		{ href: CLIENTS_REPO, label: f.appsCode, external: true },
 		{ href: RELEASES_URL, label: f.releases, external: true },
-		{ href: 'https://github.com/Kinovna/kinovna-plugins', label: f.plugins, external: true },
-		{ href: 'https://github.com/Kinovna/kinovna-sdk', label: f.sdk, external: true },
-		{ href: 'https://github.com/Kinovna', label: f.github, external: true }
+		{ href: PLUGINS_REPO, label: f.plugins, external: true },
+		{ href: SDK_REPO, label: f.sdk, external: true },
+		{ href: GITHUB, label: f.github, external: true },
+		{ href: resolve('/[lang]/privacy', { lang: i18n.locale }), label: f.privacy, external: false }
 	]);
 </script>
 
